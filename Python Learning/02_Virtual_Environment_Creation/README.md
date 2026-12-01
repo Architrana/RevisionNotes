@@ -51,6 +51,15 @@ pip freeze > requirements.txt
 
 ---
 
+### How to check terminal is running system Python or Virtual environment python
+```bash
+python -c "import sys; print(sys.executable)" 
+# if it returns path where you initialized virtual environment, 
+# only then virtual environment terminal is activated
+
+```
+
+
 ### Why This Workflow Powers Collaboration and Deployment
 
 * **Eliminates "It Works on My Machine":** By pinning exact package versions (e.g., using `==`) and capturing them via `pip freeze`, every team member runs an identical codebase environment, preventing sudden version-mismatch bugs.

@@ -17,3 +17,7 @@ python3.12 -m venv .venv
 source .venv/bin/activate
 ```
 
+
+## Starting a New project using FASTAPI
+- [Run and Debug FASTAPI in Docker with VSCode Like a Pro!](https://www.youtube.com/watch?v=Xi0FwZuXMZQ)
+- [How to Easily Debug a FastAPI App in VSCode](https://www.youtube.com/watch?v=C-bie4ZY_o0)
